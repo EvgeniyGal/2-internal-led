@@ -1,0 +1,632 @@
+[
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\CDC.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\CDC.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\CDC.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\CDC.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\HardwareSerial.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\HardwareSerial.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\HardwareSerial0.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial0.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial0.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\HardwareSerial0.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\HardwareSerial1.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial1.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial1.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\HardwareSerial1.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\HardwareSerial2.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial2.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial2.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\HardwareSerial2.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\HardwareSerial3.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial3.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\HardwareSerial3.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\HardwareSerial3.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\IPAddress.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\IPAddress.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\IPAddress.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\IPAddress.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\PluggableUSB.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\PluggableUSB.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\PluggableUSB.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\PluggableUSB.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\Print.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\Print.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\Print.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\Print.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\Stream.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\Stream.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\Stream.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\Stream.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\Tone.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\Tone.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\Tone.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\Tone.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\USBCore.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\USBCore.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\USBCore.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\USBCore.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\WInterrupts.c.o -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\WInterrupts.c",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\WInterrupts.c",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\WInterrupts.c.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\WMath.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\WMath.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\WMath.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\WMath.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\WString.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\WString.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\WString.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\WString.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\abi.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\abi.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\abi.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\abi.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\hooks.c.o -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\hooks.c",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\hooks.c",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\hooks.c.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\main.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\main.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\main.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\main.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\new.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\new.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\new.cpp",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\new.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\wiring.c.o -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring.c",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring.c",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\wiring.c.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\wiring_analog.c.o -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_analog.c",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_analog.c",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\wiring_analog.c.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\wiring_digital.c.o -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_digital.c",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_digital.c",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\wiring_digital.c.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -mmcu=atmega2560 -x assembler-with-cpp -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega -c -o .pio\\build\\megaatmega2560\\FrameworkArduino\\wiring_pulse.S.o C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_pulse.S",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_pulse.S",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\wiring_pulse.S.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\wiring_pulse.c.o -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_pulse.c",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_pulse.c",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\wiring_pulse.c.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\megaatmega2560\\FrameworkArduino\\wiring_shift.c.o -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_shift.c",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino\\wiring_shift.c",
+        "output": ".pio\\build\\megaatmega2560\\FrameworkArduino\\wiring_shift.c.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o \".pio\\build\\megaatmega2560\\libd8c\\Adafruit NeoPixel\\Adafruit_NeoPixel.cpp.o\" -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\\Adafruit_NeoPixel.cpp\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\\Adafruit_NeoPixel.cpp",
+        "output": ".pio\\build\\megaatmega2560\\libd8c\\Adafruit NeoPixel\\Adafruit_NeoPixel.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o \".pio\\build\\megaatmega2560\\libd8c\\Adafruit NeoPixel\\Adafruit_Neopixel_RP2.cpp.o\" -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\\Adafruit_Neopixel_RP2.cpp\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\\Adafruit_Neopixel_RP2.cpp",
+        "output": ".pio\\build\\megaatmega2560\\libd8c\\Adafruit NeoPixel\\Adafruit_Neopixel_RP2.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o \".pio\\build\\megaatmega2560\\libd8c\\Adafruit NeoPixel\\esp.c.o\" -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\\esp.c\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\\esp.c",
+        "output": ".pio\\build\\megaatmega2560\\libd8c\\Adafruit NeoPixel\\esp.c.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o \".pio\\build\\megaatmega2560\\libd8c\\Adafruit NeoPixel\\esp8266.c.o\" -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\\esp8266.c\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\\esp8266.c",
+        "output": ".pio\\build\\megaatmega2560\\libd8c\\Adafruit NeoPixel\\esp8266.c.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o \".pio\\build\\megaatmega2560\\libd8c\\Adafruit NeoPixel\\kendyte_k210.c.o\" -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\\kendyte_k210.c\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\\kendyte_k210.c",
+        "output": ".pio\\build\\megaatmega2560\\libd8c\\Adafruit NeoPixel\\kendyte_k210.c.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o \".pio\\build\\megaatmega2560\\libd8c\\Adafruit NeoPixel\\psoc6.c.o\" -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\\psoc6.c\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\\psoc6.c",
+        "output": ".pio\\build\\megaatmega2560\\libd8c\\Adafruit NeoPixel\\psoc6.c.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\libc7b\\SoftwareSerial\\SoftwareSerial.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src\\SoftwareSerial.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src\\SoftwareSerial.cpp",
+        "output": ".pio\\build\\megaatmega2560\\libc7b\\SoftwareSerial\\SoftwareSerial.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\libf15\\SPI\\SPI.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src\\SPI.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src\\SPI.cpp",
+        "output": ".pio\\build\\megaatmega2560\\libf15\\SPI\\SPI.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib922\\SD\\File.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\SD\\src\\File.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\SD\\src\\File.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib922\\SD\\File.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib922\\SD\\SD.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\SD\\src\\SD.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\SD\\src\\SD.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib922\\SD\\SD.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib922\\SD\\utility\\Sd2Card.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\SD\\src\\utility\\Sd2Card.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\SD\\src\\utility\\Sd2Card.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib922\\SD\\utility\\Sd2Card.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib922\\SD\\utility\\SdFile.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\SD\\src\\utility\\SdFile.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\SD\\src\\utility\\SdFile.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib922\\SD\\utility\\SdFile.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib922\\SD\\utility\\SdVolume.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\SD\\src\\utility\\SdVolume.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\SD\\src\\utility\\SdVolume.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib922\\SD\\utility\\SdVolume.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\extras+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\extras+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\extras+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\extras+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.asset+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.asset+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.asset+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.asset+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.audio+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.audio+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.audio+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.audio+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.channels+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.channels+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.channels+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.channels+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.chipsets+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.chipsets+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.chipsets+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.chipsets+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.codec+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.codec+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.codec+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.codec+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.control+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.control+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.control+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.control+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.fled+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.fled+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.fled+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.fled+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.font+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.font+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.font+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.font+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.fs+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.fs+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.fs+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.fs+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.fs.embedded+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.fs.embedded+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.fs.embedded+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.fs.embedded+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.fs.sd+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.fs.sd+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.fs.sd+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.fs.sd+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.fx+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.fx+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.fx+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.fx+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.gfx+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.gfx+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.gfx+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.gfx+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.log+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.log+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.log+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.log+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.math+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.math+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.math+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.math+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.net+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.net+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.net+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.net+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.net.ota+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.net.ota+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.net.ota+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.net.ota+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.remote+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.remote+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.remote+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.remote+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.sensors+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.sensors+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.sensors+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.sensors+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.stl+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.stl+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.stl+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.stl+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.system+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.system+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.system+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.system+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.system.analog+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.system.analog+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.system.analog+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.system.analog+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.system.sd+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.system.sd+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.system.sd+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.system.sd+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.task+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.task+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.task+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.task+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.test+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.test+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.test+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.test+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.ui+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.ui+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.ui+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.ui+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.video+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.video+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.video+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.video+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.wdt+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.wdt+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\fl.wdt+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\fl.wdt+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\platforms+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\platforms+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\platforms+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\platforms+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\platforms.esp.32.net+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\platforms.esp.32.net+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\platforms.esp.32.net+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\platforms.esp.32.net+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\platforms.esp.32.ota+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\platforms.esp.32.ota+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\platforms.esp.32.ota+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\platforms.esp.32.ota+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\platforms.esp.8266.ota+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\platforms.esp.8266.ota+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\platforms.esp.8266.ota+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\platforms.esp.8266.ota+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\src.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\src.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\src.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\src.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\third_party+.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\third_party+.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\fl\\build\\third_party+.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\fl\\build\\third_party+.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -mmcu=atmega2560 -x assembler-with-cpp -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLED\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega -c -o .pio\\build\\megaatmega2560\\liba13\\FastLED\\platforms\\esp\\32\\drivers\\gpio_isr_rx\\fast_isr.S.o .pio\\libdeps\\megaatmega2560\\FastLED\\src\\platforms\\esp\\32\\drivers\\gpio_isr_rx\\fast_isr.S",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLED\\src\\platforms\\esp\\32\\drivers\\gpio_isr_rx\\fast_isr.S",
+        "output": ".pio\\build\\megaatmega2560\\liba13\\FastLED\\platforms\\esp\\32\\drivers\\gpio_isr_rx\\fast_isr.S.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib7cd\\FastLed_Nanit_Koval\\FastLed_Nanit_Koval.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\FastLed_Nanit_Koval\\src -I.pio\\libdeps\\megaatmega2560\\FastLED\\src -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\FastLed_Nanit_Koval\\src\\FastLed_Nanit_Koval.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\FastLed_Nanit_Koval\\src\\FastLed_Nanit_Koval.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib7cd\\FastLed_Nanit_Koval\\FastLed_Nanit_Koval.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib6f2\\Wire\\Wire.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src\\Wire.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src\\Wire.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib6f2\\Wire\\Wire.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o .pio\\build\\megaatmega2560\\lib6f2\\Wire\\utility\\twi.c.o -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src\\utility\\twi.c",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "C:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src\\utility\\twi.c",
+        "output": ".pio\\build\\megaatmega2560\\lib6f2\\Wire\\utility\\twi.c.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o \".pio\\build\\megaatmega2560\\liba02\\Adafruit BusIO\\Adafruit_BusIO_Register.cpp.o\" -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit BusIO\\Adafruit_BusIO_Register.cpp\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit BusIO\\Adafruit_BusIO_Register.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba02\\Adafruit BusIO\\Adafruit_BusIO_Register.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o \".pio\\build\\megaatmega2560\\liba02\\Adafruit BusIO\\Adafruit_GenericDevice.cpp.o\" -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit BusIO\\Adafruit_GenericDevice.cpp\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit BusIO\\Adafruit_GenericDevice.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba02\\Adafruit BusIO\\Adafruit_GenericDevice.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o \".pio\\build\\megaatmega2560\\liba02\\Adafruit BusIO\\Adafruit_I2CDevice.cpp.o\" -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit BusIO\\Adafruit_I2CDevice.cpp\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit BusIO\\Adafruit_I2CDevice.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba02\\Adafruit BusIO\\Adafruit_I2CDevice.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o \".pio\\build\\megaatmega2560\\liba02\\Adafruit BusIO\\Adafruit_SPIDevice.cpp.o\" -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit BusIO\\Adafruit_SPIDevice.cpp\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit BusIO\\Adafruit_SPIDevice.cpp",
+        "output": ".pio\\build\\megaatmega2560\\liba02\\Adafruit BusIO\\Adafruit_SPIDevice.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o \".pio\\build\\megaatmega2560\\libe05\\Adafruit GFX Library\\Adafruit_GFX.cpp.o\" -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\\Adafruit_GFX.cpp\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\\Adafruit_GFX.cpp",
+        "output": ".pio\\build\\megaatmega2560\\libe05\\Adafruit GFX Library\\Adafruit_GFX.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o \".pio\\build\\megaatmega2560\\libe05\\Adafruit GFX Library\\Adafruit_GrayOLED.cpp.o\" -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\\Adafruit_GrayOLED.cpp\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\\Adafruit_GrayOLED.cpp",
+        "output": ".pio\\build\\megaatmega2560\\libe05\\Adafruit GFX Library\\Adafruit_GrayOLED.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o \".pio\\build\\megaatmega2560\\libe05\\Adafruit GFX Library\\Adafruit_SPITFT.cpp.o\" -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\\Adafruit_SPITFT.cpp\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\\Adafruit_SPITFT.cpp",
+        "output": ".pio\\build\\megaatmega2560\\libe05\\Adafruit GFX Library\\Adafruit_SPITFT.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-gcc.exe -o \".pio\\build\\megaatmega2560\\libe05\\Adafruit GFX Library\\glcdfont.c.o\" -c -std=gnu11 -fno-fat-lto-objects -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\\glcdfont.c\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\\glcdfont.c",
+        "output": ".pio\\build\\megaatmega2560\\libe05\\Adafruit GFX Library\\glcdfont.c.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o \".pio\\build\\megaatmega2560\\libccb\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST7735.cpp.o\" -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST7735.cpp\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST7735.cpp",
+        "output": ".pio\\build\\megaatmega2560\\libccb\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST7735.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o \".pio\\build\\megaatmega2560\\libccb\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST7789.cpp.o\" -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST7789.cpp\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST7789.cpp",
+        "output": ".pio\\build\\megaatmega2560\\libccb\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST7789.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o \".pio\\build\\megaatmega2560\\libccb\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST7796S.cpp.o\" -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST7796S.cpp\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST7796S.cpp",
+        "output": ".pio\\build\\megaatmega2560\\libccb\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST7796S.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o \".pio\\build\\megaatmega2560\\libccb\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST77xx.cpp.o\" -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 \"-I.pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega \".pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST77xx.cpp\"",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST77xx.cpp",
+        "output": ".pio\\build\\megaatmega2560\\libccb\\Adafruit ST7735 and ST7789 Library\\Adafruit_ST77xx.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib9c0\\Servo\\avr\\Servo.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\Servo\\src\\avr\\Servo.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Servo\\src\\avr\\Servo.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib9c0\\Servo\\avr\\Servo.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib9c0\\Servo\\esp32\\Servo.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\Servo\\src\\esp32\\Servo.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Servo\\src\\esp32\\Servo.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib9c0\\Servo\\esp32\\Servo.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib9c0\\Servo\\mbed\\Servo.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\Servo\\src\\mbed\\Servo.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Servo\\src\\mbed\\Servo.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib9c0\\Servo\\mbed\\Servo.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib9c0\\Servo\\megaavr\\Servo.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\Servo\\src\\megaavr\\Servo.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Servo\\src\\megaavr\\Servo.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib9c0\\Servo\\megaavr\\Servo.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib9c0\\Servo\\nrf52\\Servo.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\Servo\\src\\nrf52\\Servo.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Servo\\src\\nrf52\\Servo.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib9c0\\Servo\\nrf52\\Servo.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib9c0\\Servo\\renesas\\Servo.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\Servo\\src\\renesas\\Servo.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Servo\\src\\renesas\\Servo.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib9c0\\Servo\\renesas\\Servo.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib9c0\\Servo\\sam\\Servo.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\Servo\\src\\sam\\Servo.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Servo\\src\\sam\\Servo.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib9c0\\Servo\\sam\\Servo.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib9c0\\Servo\\samd\\Servo.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\Servo\\src\\samd\\Servo.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Servo\\src\\samd\\Servo.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib9c0\\Servo\\samd\\Servo.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib9c0\\Servo\\stm32f4\\Servo.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\Servo\\src\\stm32f4\\Servo.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Servo\\src\\stm32f4\\Servo.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib9c0\\Servo\\stm32f4\\Servo.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib9c0\\Servo\\xmc\\Servo.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\Servo\\src\\xmc\\Servo.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Servo\\src\\xmc\\Servo.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib9c0\\Servo\\xmc\\Servo.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\lib9c0\\Servo\\zephyr\\Servo.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\Servo\\src\\zephyr\\Servo.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\Servo\\src\\zephyr\\Servo.cpp",
+        "output": ".pio\\build\\megaatmega2560\\lib9c0\\Servo\\zephyr\\Servo.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\libde9\\NanitLib\\Approof\\Approof.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\NanitLib\\src -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\EEPROM\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -I.pio\\libdeps\\megaatmega2560\\FastLed_Nanit_Koval\\src -I.pio\\libdeps\\megaatmega2560\\FastLED\\src -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\NanitLib\\src\\Approof\\Approof.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\NanitLib\\src\\Approof\\Approof.cpp",
+        "output": ".pio\\build\\megaatmega2560\\libde9\\NanitLib\\Approof\\Approof.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\libde9\\NanitLib\\NanitInits.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\NanitLib\\src -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\EEPROM\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -I.pio\\libdeps\\megaatmega2560\\FastLed_Nanit_Koval\\src -I.pio\\libdeps\\megaatmega2560\\FastLED\\src -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\NanitLib\\src\\NanitInits.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\NanitLib\\src\\NanitInits.cpp",
+        "output": ".pio\\build\\megaatmega2560\\libde9\\NanitLib\\NanitInits.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\libde9\\NanitLib\\NanitLib.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\NanitLib\\src -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\EEPROM\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -I.pio\\libdeps\\megaatmega2560\\FastLed_Nanit_Koval\\src -I.pio\\libdeps\\megaatmega2560\\FastLED\\src -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\NanitLib\\src\\NanitLib.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\NanitLib\\src\\NanitLib.cpp",
+        "output": ".pio\\build\\megaatmega2560\\libde9\\NanitLib\\NanitLib.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\libde9\\NanitLib\\SerialNumber.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -I.pio\\libdeps\\megaatmega2560\\NanitLib\\src -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\EEPROM\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -I.pio\\libdeps\\megaatmega2560\\FastLed_Nanit_Koval\\src -I.pio\\libdeps\\megaatmega2560\\FastLED\\src -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega .pio\\libdeps\\megaatmega2560\\NanitLib\\src\\SerialNumber.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": ".pio\\libdeps\\megaatmega2560\\NanitLib\\src\\SerialNumber.cpp",
+        "output": ".pio\\build\\megaatmega2560\\libde9\\NanitLib\\SerialNumber.cpp.o"
+    },
+    {
+        "command": "C:\\Users\\evgen\\.platformio\\packages\\toolchain-atmelavr\\bin\\avr-g++.exe -o .pio\\build\\megaatmega2560\\src\\main.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I.pio\\libdeps\\megaatmega2560\\NanitLib\\src -I.pio\\libdeps\\megaatmega2560\\Servo\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\EEPROM\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit ST7735 and ST7789 Library\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit GFX Library\\src\" \"-I.pio\\libdeps\\megaatmega2560\\Adafruit BusIO\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\Wire\\src -I.pio\\libdeps\\megaatmega2560\\FastLed_Nanit_Koval\\src -I.pio\\libdeps\\megaatmega2560\\FastLED\\src -I.pio\\libdeps\\megaatmega2560\\SD\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SPI\\src -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\libraries\\SoftwareSerial\\src \"-I.pio\\libdeps\\megaatmega2560\\Adafruit NeoPixel\" -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\cores\\arduino -IC:\\Users\\evgen\\.platformio\\packages\\framework-arduino-avr\\variants\\mega src\\main.cpp",
+        "directory": "D:\\Projects\\arduino\\2-internal-led",
+        "file": "src\\main.cpp",
+        "output": ".pio\\build\\megaatmega2560\\src\\main.cpp.o"
+    }
+]
